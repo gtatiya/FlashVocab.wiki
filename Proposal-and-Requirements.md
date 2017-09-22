@@ -8,7 +8,7 @@ Anyone who wishes to improve his or her English vocabulary can use this app. How
 
 # People in support
 
-Last semester, I took COMP 171-01 Human-Computer Interaction, in which I developed a prototype of this app and conducted user test on 5 people. In the user test post-questionnaire, there was a question "Do you think this App would have been helpful for learning English vocabulary for tests like GRE, SAT, and TOEFL?" And all of then responded "Yes". You can find their statements in this [excel file] (https://github.com/gtatiya/FlashVocab/blob/master/FlashVocab%20Usability%20Testing%20Post-questionnaire.csv).
+Last semester, I took COMP 171-01 Human-Computer Interaction, in which I developed a prototype of this app and conducted user test on 5 people. In the user test post-questionnaire, there was a question "Do you think this App would have been helpful for learning English vocabulary for tests like GRE, SAT, and TOEFL?" And all of then responded "Yes". You can find their statements in this [excel file](https://github.com/gtatiya/FlashVocab/blob/master/FlashVocab%20Usability%20Testing%20Post-questionnaire.csv).
 
 # Core functionality of the app, the most important functions and transactions of the app.
 
