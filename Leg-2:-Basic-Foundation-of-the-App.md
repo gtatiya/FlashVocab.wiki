@@ -1,0 +1,41 @@
+# Wireframes:
+
+## Home Screen:
+
+This is the first screen user will see. They can start studying by pressing "Study Vocabulary", browse all the flashcards by pressing "Card Browser", and go to settings by pressing "Settings".
+
+## Study:
+
+Before user start studying the flashcard, they can see how many cards are due today, how many cards they have learned, and how many cards are left to learn.
+
+## Card Browser:
+In Card Browser, user can browse all the cards, and also search of a word.
+
+## Settings:
+In Settings, user can set their preference of New cards/day, Maximum Review cards/day, Select card type, and view tutorial.
+
+## Word card:
+
+For 'Word card', user have to read the word on its front and recall its meaning, and press 'SHOW ANSWER' to read its meaning along with other learning aids on its back and verify your answer. User can now enter your confidence level for the word by pressing any one of three 'rating' buttons.
+
+## MCQ card:
+
+For 'MCQ card', user will be shown meaning along with picture and a four choices of words. User have to type the correct choice corresponding to their answer, and press 'SHOW ANSWER' button on your keyboard to see the correct option and verify the answer. User can now enter your confidence level for the word by pressing any one of three 'rating' buttons.
+
+## Meaning card:
+
+For 'Meaning card', user have to read the meaning along with picture and type the word for it, and press 'SHOW ANSWER' button on your keyboard to see the correct word and verify the answer. User can now enter your confidence level for the word by pressing any one of three 'rating' buttons.
+
+
+# Architecture of the Platform
+
+The architecture of the is pretty straightforward. It will use Glide to display images form the interned and Google Cloud Translation API to language translation. Most of the architecture is standalone, and here is the top-level state diagram of the system:
+
+<img src="https://github.com/gtatiya/My-Projects/blob/master/Mobile-Controlled-Robot-DTMF/pic.JPG" align="middle">
+
+
+
+# List of third-party APIs
+
+* [Glide](https://github.com/bumptech/glide): For fetching, decoding, and displaying video stills, images, and animated GIFs.
+* [Google Cloud Translation API](https://cloud.google.com/translate/): Cloud Translation API provides a simple programmatic interface for translating an arbitrary string into any supported language using state-of-the-art Neural Machine Translation.
