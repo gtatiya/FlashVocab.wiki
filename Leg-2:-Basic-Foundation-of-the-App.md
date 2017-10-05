@@ -31,7 +31,7 @@ For 'Meaning card', user have to read the meaning along with picture and type th
 
 The architecture of the is pretty straightforward. It will use Glide to display images form the interned and Google Cloud Translation API to language translation. Most of the architecture is standalone, and here is the top-level state diagram of the system:
 
-<img src="https://github.com/gtatiya/My-Projects/blob/master/Mobile-Controlled-Robot-DTMF/pic.JPG" align="middle">
+<img src="https://marvelapp.com/6f7ccj1/screen/33059571" align="middle">
 
 
 
