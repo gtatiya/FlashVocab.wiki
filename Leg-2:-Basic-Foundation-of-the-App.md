@@ -4,15 +4,23 @@
 
 This is the first screen user will see. They can start studying by pressing "Study Vocabulary", browse all the flashcards by pressing "Card Browser", and go to settings by pressing "Settings".
 
+<img src="https://github.com/gtatiya/FlashVocab/blob/experimental/docs/leg2/1_Home%20Screen.png" align="middle">
+
 ## Study:
 
 Before user start studying the flashcard, they can see how many cards are due today, how many cards they have learned, and how many cards are left to learn.
 
+<img src="https://github.com/gtatiya/FlashVocab/blob/experimental/docs/leg2/2_Study.png" align="middle">
+
 ## Card Browser:
 In Card Browser, user can browse all the cards, and also search of a word.
 
+<img src="https://github.com/gtatiya/FlashVocab/blob/experimental/docs/leg2/3_Card%20Browser.png" align="middle">
+
 ## Settings:
 In Settings, user can set their preference of New cards/day, Maximum Review cards/day, Select card type, and view tutorial.
+
+<img src="https://github.com/gtatiya/FlashVocab/blob/experimental/docs/leg2/4_Settings.png" align="middle">
 
 ## Word card:
 
@@ -31,9 +39,7 @@ For 'Meaning card', user have to read the meaning along with picture and type th
 
 The architecture of the is pretty straightforward. It will use Glide to display images form the interned and Google Cloud Translation API to language translation. Most of the architecture is standalone, and here is the top-level state diagram of the system:
 
-<img src="https://marvelapp.com/6f7ccj1/screen/33059571" align="middle">
-
-
+<img src="https://github.com/gtatiya/FlashVocab/blob/experimental/docs/leg2/Architecture%20of%20the%20Platform.png" align="middle">
 
 # List of third-party APIs
 
