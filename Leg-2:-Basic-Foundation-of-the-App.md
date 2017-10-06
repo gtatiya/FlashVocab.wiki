@@ -26,14 +26,21 @@ In Settings, user can set their preference of New cards/day, Maximum Review card
 
 For 'Word card', user have to read the word on its front and recall its meaning, and press 'SHOW ANSWER' to read its meaning along with other learning aids on its back and verify your answer. User can now enter your confidence level for the word by pressing any one of three 'rating' buttons.
 
+<img src="https://github.com/gtatiya/FlashVocab/blob/experimental/docs/leg2/5_Word_card.png" align="middle">
+
+<img src="https://github.com/gtatiya/FlashVocab/blob/experimental/docs/leg2/5_Word_card2.png" align="middle">
+
 ## MCQ card:
 
 For 'MCQ card', user will be shown meaning along with picture and a four choices of words. User have to type the correct choice corresponding to their answer, and press 'SHOW ANSWER' button on your keyboard to see the correct option and verify the answer. User can now enter your confidence level for the word by pressing any one of three 'rating' buttons.
+
+<img src="https://github.com/gtatiya/FlashVocab/blob/experimental/docs/leg2/6_MCQ_card.png" align="middle">
 
 ## Meaning card:
 
 For 'Meaning card', user have to read the meaning along with picture and type the word for it, and press 'SHOW ANSWER' button on your keyboard to see the correct word and verify the answer. User can now enter your confidence level for the word by pressing any one of three 'rating' buttons.
 
+<img src="https://github.com/gtatiya/FlashVocab/blob/experimental/docs/leg2/7_Meaning_card.png" align="middle">
 
 # Architecture of the Platform
 
