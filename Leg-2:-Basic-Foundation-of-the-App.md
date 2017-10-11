@@ -52,7 +52,7 @@ The information about the vocabularies like word, meaning, example, image links,
 
 ## Word pronunciation:
 
-To create sound file of words, [TextToSpeech](https://developer.android.com/reference/android/speech/tts/TextToSpeech.html) will be used is a class in android.
+To create sound file of words, [TextToSpeech](https://developer.android.com/reference/android/speech/tts/TextToSpeech.html) will be used, which is a class in android.
 
 ## Images:
 
