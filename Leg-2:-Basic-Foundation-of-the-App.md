@@ -48,7 +48,7 @@ For 'Meaning card', user have to read the meaning along with picture and type th
 
 ## Vocabulary database:
 
-The information about the vocabularies like word, meaning, example, picture links, synonyms, antonyms, will be stored locally in [SQLite](https://developer.android.com/training/basics/data-storage/databases.html) database.
+The information about the vocabularies like word, meaning, example, image links, synonyms, antonyms, will be stored locally in [SQLite](https://developer.android.com/training/basics/data-storage/databases.html) database.
 
 ## Word pronunciation:
 
