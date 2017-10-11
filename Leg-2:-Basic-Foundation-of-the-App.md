@@ -46,6 +46,20 @@ For 'Meaning card', user have to read the meaning along with picture and type th
 
 # Architecture of the Platform
 
+## Vocabulary database:
+
+The information about the vocabularies like word, meaning, example, picture links, synonyms, antonyms, will be stored locally in [SQLite](https://developer.android.com/training/basics/data-storage/databases.html) database.
+
+## Word pronunciation:
+
+To create sound file of words, [TextToSpeech](https://developer.android.com/reference/android/speech/tts/TextToSpeech.html) will be used is a class in android.
+
+## Images:
+
+Storing images locally in mobile could take a lot of space, so images will be stored in Google Drive and displayed on cards using [Glide](https://github.com/bumptech/glide) API.
+
+## State diagram
+
 The architecture of the is pretty straightforward. It will use Glide to display images form the interned and Google Cloud Translation API to language translation. Most of the architecture is standalone, and here is the top-level state diagram of the system:
 
 <img src="https://github.com/gtatiya/FlashVocab/blob/experimental/docs/leg2/Architecture%20of%20the%20Platform.png" align="middle">
