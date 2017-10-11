@@ -58,7 +58,7 @@ To create sound file of words, [TextToSpeech](https://developer.android.com/refe
 
 Storing images locally in mobile could take a lot of space, so images will be stored in Google Drive and displayed on cards using [Glide](https://github.com/bumptech/glide) API.
 
-## State diagram
+## State diagram:
 
 The architecture of the is pretty straightforward. It will use Glide to display images form the interned and Google Cloud Translation API to language translation. Most of the architecture is standalone, and here is the top-level state diagram of the system:
 
