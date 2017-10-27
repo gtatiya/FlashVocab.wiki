@@ -1,8 +1,8 @@
 # Minimum Viable Product (MVP):
 
-Google Cloud Platform is used to host pictures.
-Imported Vocabulary database into SQLite.
-Implemented "Word card" for 5 words {Press STUDY VOCABULARY}.
+- Google Cloud Platform is used to host pictures.
+- Imported Vocabulary database into SQLite.
+- Implemented "Word card" for 5 words {Press STUDY VOCABULARY}.
 
 # Screenshots:
 
